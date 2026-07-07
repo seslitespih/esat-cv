@@ -14,8 +14,8 @@ export const profile = {
     { en: "AI-Assisted Software Builder", tr: "AI Destekli Yazılım Geliştirici" },
   ] as Loc[],
   headline: {
-    en: "I turn language, quality and code into measurable business results.",
-    tr: "Dili, kaliteyi ve kodu ölçülebilir iş sonuçlarına dönüştürüyorum.",
+    en: "Quality Control Manager and Chinese interpreter who also builds practical software with AI.",
+    tr: "Kalite Kontrol Yöneticisi ve Çince tercüman; ayrıca AI ile pratik yazılımlar geliştiriyorum.",
   } as Loc,
   location: { en: "Istanbul, Türkiye", tr: "İstanbul, Türkiye" } as Loc,
   birth: "16.01.1996 · Kırklareli",
@@ -114,12 +114,12 @@ export const experiences: Experience[] = [
         tr: "Paketleme malzemelerinin (kutu, koli, izolasyon, etiket) stok kontrolünü yapıyor; eksiklikleri önceden tespit edip koordineli şekilde temin ediyorum.",
       },
       {
-        en: "Manage shipment organization: vehicle planning, loading and waybill creation — every step until the product leaves the factory.",
-        tr: "Sevkiyat organizasyonunu yönetiyorum: araç planlaması, yükleme ve irsaliye oluşturma dahil ürünün fabrikadan çıkışına kadar tüm adımlar.",
+        en: "Manage shipment organization — coordinating vehicle planning, loading and waybill creation and keeping everyone informed at every step until the product leaves the factory.",
+        tr: "Sevkiyat organizasyonunu yönetiyorum: araç planlaması, yükleme ve irsaliye oluşturma dahil ürünün fabrikadan çıkışına kadar tüm adımlara bilgi vererek organizasyonu yönetiyorum.",
       },
       {
-        en: "Detect defective products, log them into the system, investigate root cause and organize corrective action when needed.",
-        tr: "Hatalı ürünleri tespit edip sisteme işliyor; problem kaynağını araştırarak çözümü netleştiriyor ve gerektiğinde düzeltme sürecini organize ediyorum.",
+        en: "Log defective products flagged by my quality-control team into the system; investigate the root cause and resolve it myself or with support from colleagues in China, organizing the corrective process when needed.",
+        tr: "Kalite kontrol ekibimin fark ettiği hatalı ürünleri tespit edip sisteme işliyor; problem kaynağını araştırarak çözümü kendim ya da Çin'deki arkadaşlardan destek alarak netleştiriyor ve gerektiğinde düzeltme sürecini organize ediyorum.",
       },
       {
         en: "On machine faults, communicate directly with Chinese engineers to speed up resolution and source parts, molds and technical drawings from China.",
@@ -142,16 +142,24 @@ export const experiences: Experience[] = [
     period: { en: "Jan 2023 — Mar 2023", tr: "Ocak 2023 — Mart 2023" },
     location: { en: "Remote", tr: "Uzaktan" },
     summary: {
-      en: "Independently ran retail export of Turkish handmade goods to the US and Canada via Etsy.",
-      tr: "Türkiye'de üretilen el yapımı ürünlerin Etsy üzerinden ABD ve Kanada'ya perakende ihracatını bağımsız olarak yürüttüm.",
+      en: "Independently ran a cross-border retail business selling Turkish handmade ceramics to the US and Canada through Etsy.",
+      tr: "Türk el yapımı seramik ürünlerini Etsy üzerinden ABD ve Kanada'ya sattığım sınır ötesi perakende işini bağımsız olarak yürüttüm.",
     },
     points: [
       {
-        en: "Managed listing, customer communication and order fulfillment end to end for a US/Canada customer base.",
-        tr: "ABD/Kanada müşteri kitlesi için ürün listeleme, müşteri iletişimi ve sipariş yönetimini uçtan uca yürüttüm.",
+        en: "Sold Turkish handmade ceramics — bowls, mugs and decorative pieces — to buyers across the US and Canada.",
+        tr: "Türk el yapımı seramik ürünlerini (kâse, kupa ve dekoratif parçalar) ABD ve Kanada'daki alıcılara sattım.",
+      },
+      {
+        en: "Ran the whole pipeline solo: product listings and SEO, photography, pricing and international shipping.",
+        tr: "Tüm süreci tek başıma yönettim: ürün listeleme ve SEO, fotoğraf, fiyatlandırma ve uluslararası kargo.",
+      },
+      {
+        en: "Handled customer communication and after-sales in English, keeping ratings high with overseas buyers.",
+        tr: "Müşteri iletişimi ve satış sonrası desteği İngilizce yürüttüm; yurt dışı alıcılarla puanları yüksek tuttum.",
       },
     ],
-    tags: ["E-commerce", "Export", "Customer Communication"],
+    tags: ["E-commerce", "Turkish Ceramics", "Export", "Customer Communication"],
   },
   {
     role: { en: "Sales & Marketing Specialist", tr: "Satış ve Pazarlama Uzmanı" },

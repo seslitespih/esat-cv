@@ -15,18 +15,7 @@ export function International() {
       <div className="container-x">
         <SectionHeader
           eyebrow={t({ en: "International", tr: "Uluslararası" })}
-          title={
-            <>
-              {t({ en: "Lived and worked", tr: "Yaşadım ve çalıştım:" })}{" "}
-              <span className="gradient-text">
-                {t({ en: "across borders", tr: "sınırların ötesinde" })}
-              </span>
-            </>
-          }
-          description={t({
-            en: "Real immersion — not tourism. Years abroad that shaped how I work with multicultural teams.",
-            tr: "Gerçek daldırma — turizm değil. Çok kültürlü ekiplerle çalışma tarzımı şekillendiren yurt dışı yılları.",
-          })}
+          title={t({ en: "International experience", tr: "Uluslararası deneyim" })}
         />
 
         <RevealGroup className="mt-12 grid gap-5 md:grid-cols-3">

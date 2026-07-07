@@ -15,14 +15,7 @@ export function Education() {
       <div className="container-x">
         <SectionHeader
           eyebrow={t({ en: "Education", tr: "Eğitim" })}
-          title={
-            <>
-              {t({ en: "Studied", tr: "Okuduğum:" })}{" "}
-              <span className="gradient-text">
-                {t({ en: "languages & trade", tr: "diller & ticaret" })}
-              </span>
-            </>
-          }
+          title={t({ en: "Education", tr: "Eğitim" })}
         />
 
         <div className="relative mt-12">

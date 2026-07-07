@@ -15,14 +15,7 @@ export function CertsVolunteer() {
       <div className="container-x">
         <SectionHeader
           eyebrow={t({ en: "Credentials & Community", tr: "Belgeler & Topluluk" })}
-          title={
-            <>
-              {t({ en: "Certified,", tr: "Belgeli," })}{" "}
-              <span className="gradient-text">
-                {t({ en: "and giving back", tr: "ve topluma katkı" })}
-              </span>
-            </>
-          }
+          title={t({ en: "Certifications & volunteering", tr: "Sertifikalar & gönüllülük" })}
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-2">

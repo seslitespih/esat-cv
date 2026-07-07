@@ -40,18 +40,11 @@ export function Projects() {
     <section id="projects" className="relative py-24 sm:py-32">
       <div className="container-x">
         <SectionHeader
-          eyebrow={t({ en: "Featured Projects", tr: "Öne Çıkan Projeler" })}
-          title={
-            <>
-              {t({ en: "Real products, shipped with", tr: "Gerçek ürünler," })}{" "}
-              <span className="gradient-text">
-                {t({ en: "AI-assisted development", tr: "AI destekli geliştirmeyle" })}
-              </span>
-            </>
-          }
+          eyebrow={t({ en: "Projects", tr: "Projeler" })}
+          title={t({ en: "Things I've built", tr: "Yaptığım işler" })}
           description={t({
-            en: "Factory systems, AI apps and mobile products — each solving a concrete problem. Open any card for the full case study.",
-            tr: "Fabrika sistemleri, AI uygulamaları ve mobil ürünler — her biri somut bir problemi çözüyor. Tam vaka çalışması için karta dokunun.",
+            en: "Factory systems, mobile apps and AI products I've designed and shipped — on the web, iOS and Android.",
+            tr: "Web, iOS ve Android üzerinde tasarlayıp yayınladığım fabrika sistemleri, mobil uygulamalar ve AI ürünleri.",
           })}
         />
 
@@ -120,9 +113,20 @@ export function Projects() {
                       <span className="text-[11px] text-muted">{p.year}</span>
                     </div>
                     <h3 className="font-display text-lg font-semibold">{p.name}</h3>
-                    <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted">
+                    <p className="mt-2 text-sm leading-relaxed text-muted">
                       {t(p.tagline)}
                     </p>
+
+                    {/* key features — visible without opening the case study */}
+                    <ul className="mt-4 space-y-1.5">
+                      {p.features.slice(0, 3).map((f, k) => (
+                        <li key={k} className="flex gap-2 text-[13px] leading-snug text-muted">
+                          <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-brand" />
+                          {t(f)}
+                        </li>
+                      ))}
+                    </ul>
+
                     <div className="mt-4 flex flex-wrap gap-1.5">
                       {p.tech.slice(0, 4).map((tech) => (
                         <span key={tech} className="chip !px-2 !py-0.5 !text-[11px]">
@@ -130,9 +134,23 @@ export function Projects() {
                         </span>
                       ))}
                     </div>
-                    <div className="mt-5 flex items-center gap-1 text-sm font-semibold text-brand">
-                      {t({ en: "View case study", tr: "Vaka çalışması" })}
-                      <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+
+                    <div className="mt-5 flex items-center justify-between border-t border-line pt-4">
+                      <span className="flex items-center gap-1 text-sm font-semibold accent-text">
+                        {t({ en: "Details", tr: "Detaylar" })}
+                        <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                      </span>
+                      {p.url && (
+                        <span
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            window.open(p.url, "_blank", "noopener,noreferrer");
+                          }}
+                          className="text-xs font-medium text-muted underline decoration-line underline-offset-2 hover:accent-text"
+                        >
+                          {t({ en: "Live ↗", tr: "Canlı ↗" })}
+                        </span>
+                      )}
                     </div>
                   </div>
                 </motion.article>

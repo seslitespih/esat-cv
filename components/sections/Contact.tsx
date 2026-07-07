@@ -37,15 +37,12 @@ export function Contact() {
                 {t({ en: "Contact", tr: "İletişim" })}
               </span>
               <h2 className="section-title text-balance">
-                {t({ en: "Let's build something", tr: "Birlikte bir şey" })}{" "}
-                <span className="gradient-text">
-                  {t({ en: "worth shipping", tr: "üretelim" })}
-                </span>
+                {t({ en: "Get in touch", tr: "İletişim" })}
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted">
                 {t({
-                  en: "Open to international and remote roles in quality, operations, interpretation or AI-assisted product work. I usually reply within a day.",
-                  tr: "Kalite, operasyon, tercümanlık veya AI destekli ürün alanında uluslararası ve uzaktan rollere açığım. Genellikle bir gün içinde dönüş yapıyorum.",
+                  en: "Open to international and remote roles in quality, operations, interpretation or AI-assisted product work.",
+                  tr: "Kalite, operasyon, tercümanlık veya AI destekli ürün alanında uluslararası ve uzaktan rollere açığım.",
                 })}
               </p>
 

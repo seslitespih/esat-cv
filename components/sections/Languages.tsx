@@ -14,18 +14,7 @@ export function Languages() {
       <div className="container-x">
         <SectionHeader
           eyebrow={t({ en: "Languages", tr: "Diller" })}
-          title={
-            <>
-              {t({ en: "Fluent across", tr: "Akıcı:" })}{" "}
-              <span className="gradient-text">
-                {t({ en: "five languages", tr: "beş dil" })}
-              </span>
-            </>
-          }
-          description={t({
-            en: "From native Turkish to advanced Mandarin, English and Kyrgyz — language is my core professional edge.",
-            tr: "Anadili Türkçe'den ileri seviye Mandarin, İngilizce ve Kırgızca'ya — dil, mesleki gücümün merkezinde.",
-          })}
+          title={t({ en: "Languages", tr: "Diller" })}
         />
 
         <RevealGroup className="mt-12 grid gap-4 sm:grid-cols-2">

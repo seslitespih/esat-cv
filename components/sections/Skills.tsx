@@ -17,14 +17,7 @@ export function Skills() {
       <div className="container-x">
         <SectionHeader
           eyebrow={t({ en: "Skills", tr: "Yetenekler" })}
-          title={
-            <>
-              {t({ en: "A rare mix of", tr: "Ender bir bileşim:" })}{" "}
-              <span className="gradient-text">
-                {t({ en: "hard & human skills", tr: "teknik & insani yetkinlik" })}
-              </span>
-            </>
-          }
+          title={t({ en: "Skills & strengths", tr: "Yetenekler & güçlü yönler" })}
         />
 
         <RevealGroup className="mt-12 grid gap-5 sm:grid-cols-2">

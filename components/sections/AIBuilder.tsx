@@ -56,19 +56,24 @@ export function AIBuilder() {
           <div className="relative">
             <SectionHeader
               eyebrow={t({ en: "AI Builder", tr: "AI Builder" })}
-              title={
-                <>
-                  {t({ en: "I build software", tr: "Yazılımı" })}{" "}
-                  <span className="gradient-text">
-                    {t({ en: "with AI, in the open", tr: "AI ile üretiyorum" })}
-                  </span>
-                </>
-              }
+              title={t({ en: "I build software with AI", tr: "AI ile yazılım geliştiriyorum" })}
               description={t({
-                en: "I practice AI-assisted development (vibe coding): rapidly prototyping apps, automating workflows and improving production systems to solve real-world business problems.",
-                tr: "AI destekli geliştirme (vibe coding) yapıyorum: uygulamaları hızla prototipliyor, iş akışlarını otomatikleştiriyor ve üretim sistemlerini iyileştirerek gerçek iş problemlerini çözüyorum.",
+                en: "I practice AI-assisted development: rapidly prototyping apps, automating workflows and improving production systems to solve real-world business problems.",
+                tr: "AI destekli geliştirme yapıyorum: uygulamaları hızla prototipliyor, iş akışlarını otomatikleştiriyor ve üretim sistemlerini iyileştirerek gerçek iş problemlerini çözüyorum.",
               })}
             />
+
+            {/* value proposition */}
+            <Reveal className="mt-8">
+              <div className="rounded-2xl border border-brand/30 bg-brand/5 p-6 sm:p-7">
+                <p className="text-balance text-base font-medium leading-relaxed sm:text-lg">
+                  {t({
+                    en: "If a factory or company brings me their problems, pain points, time-consuming tasks or error-prone processes, I design and build systems that solve them.",
+                    tr: "Bir fabrika ya da firma; sorunlarını, dertlerini, çok zaman alan işlerini veya yanlış yapılan süreçlerini bana iletirse, bunları çözebilecek sistemleri tasarlar ve kurarım.",
+                  })}
+                </p>
+              </div>
+            </Reveal>
 
             <RevealGroup className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {pillars.map((p, i) => {
