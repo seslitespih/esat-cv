@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================================================================
+   BASE TOKENS  (neutral default — used by the chooser page)
+   Each design direction overrides these under its own scope class.
+   ================================================================ */
+:root {
+  --bg: 255 255 255;
+  --surface: 255 255 255;
+  --line: 228 228 231;
+  --ink: 24 24 27;
+  --muted: 113 113 122;
+  --brand: 79 70 229;
+  --brand-2: 99 102 241;
+  --brand-3: 129 140 248;
+  --accent-soft: 79 70 229;
+  --font-display: var(--font-sora);
+  --radius: 1.25rem;
+  --shadow: 0 1px 2px rgb(24 24 27 / 0.04), 0 12px 32px -16px rgb(24 24 27 / 0.12);
+}
+
+/* ---------------- EDITORIAL LIGHT (Stripe / Notion) ---------------- */
+.v-editorial {
+  --bg: 250 250 251;
+  --surface: 255 255 255;
+  --line: 231 232 236;
+  --ink: 17 20 29;
+  --muted: 96 102 116;
+  --brand: 67 56 202;   /* indigo-700 */
+  --brand-2: 79 70 229; /* indigo-600 */
+  --brand-3: 99 102 241;/* indigo-500 */
+  --accent-soft: 67 56 202;
+  --font-display: var(--font-sora);
+  --radius: 1.15rem;
+  --shadow: 0 1px 2px rgb(17 20 29 / 0.04), 0 18px 40px -24px rgb(17 20 29 / 0.16);
+}
+.dark .v-editorial {
+  --bg: 9 11 17;
+  --surface: 15 18 27;
+  --line: 30 34 47;
+  --ink: 233 236 244;
+  --muted: 148 156 176;
+  --brand: 129 140 248;
+  --brand-2: 139 150 250;
+  --brand-3: 165 180 252;
+  --accent-soft: 129 140 248;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 24px 50px -28px rgb(0 0 0 / 0.7);
+}
+
+/* ---------------- WARM PREMIUM (editorial magazine) ---------------- */
+.v-warm {
+  --bg: 245 241 233;
+  --surface: 252 250 245;
+  --line: 226 219 205;
+  --ink: 33 29 24;
+  --muted: 116 106 92;
+  --brand: 22 82 66;    /* deep forest */
+  --brand-2: 27 94 76;
+  --brand-3: 176 92 58; /* terracotta accent for details */
+  --accent-soft: 22 82 66;
+  --font-display: var(--font-fraunces);
+  --radius: 0.9rem;
+  --shadow: 0 1px 2px rgb(33 29 24 / 0.05), 0 20px 44px -26px rgb(33 29 24 / 0.22);
+}
+.dark .v-warm {
+  --bg: 23 20 16;
+  --surface: 31 27 22;
+  --line: 54 47 38;
+  --ink: 240 235 226;
+  --muted: 168 158 143;
+  --brand: 96 176 148;
+  --brand-2: 110 186 159;
+  --brand-3: 214 138 100;
+  --accent-soft: 96 176 148;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 24px 50px -28px rgb(0 0 0 / 0.6);
+}
+
+* {
+  border-color: rgb(var(--line));
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--ink));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: rgb(var(--brand) / 0.16);
+  color: rgb(var(--ink));
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--line));
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--muted) / 0.5);
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-5xl px-5 sm:px-8;
+  }
+  .container-wide {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  /* A restrained, single-hue treatment — no rainbow. */
+  .accent-text {
+    color: rgb(var(--brand));
+  }
+  /* Kept for backward-compat: now a subtle single-hue gradient, not rainbow. */
+  .gradient-text {
+    background-image: linear-gradient(
+      100deg,
+      rgb(var(--brand)),
+      rgb(var(--brand-2))
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .card {
+    background: rgb(var(--surface));
+    border: 1px solid rgb(var(--line));
+    border-radius: var(--radius);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.3s, box-shadow 0.3s;
+  }
+  .card-hover:hover {
+    border-color: rgb(var(--brand) / 0.35);
+    box-shadow: var(--shadow);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium;
+    color: rgb(var(--muted));
+    border: 1px solid rgb(var(--line));
+    background: rgb(var(--bg));
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn text-white;
+    background: rgb(var(--brand));
+    box-shadow: 0 1px 2px rgb(var(--brand) / 0.4);
+  }
+  .btn-primary:hover {
+    background: rgb(var(--brand-2));
+    box-shadow: 0 10px 24px -10px rgb(var(--brand) / 0.55);
+  }
+  .btn-ghost {
+    @apply btn;
+    color: rgb(var(--ink));
+    border: 1px solid rgb(var(--line));
+    background: rgb(var(--surface));
+  }
+  .btn-ghost:hover {
+    border-color: rgb(var(--brand) / 0.45);
+  }
+
+  .section-eyebrow {
+    @apply mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em];
+    color: rgb(var(--brand));
+  }
+  .section-title {
+    @apply font-display text-[2rem] font-semibold leading-[1.08] tracking-tight sm:text-4xl md:text-[2.75rem];
+  }
+
+  /* Warm variant leans editorial — heavier, tighter display type. */
+  .v-warm .section-title {
+    @apply font-medium;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  /* Fine hairline grid, fades out — subtle, not an "aurora". */
+  .hairline-grid {
+    background-image: linear-gradient(rgb(var(--line) / 0.6) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--line) / 0.6) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .rule {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgb(var(--line)),
+      transparent
+    );
+  }
+}
+
+/* Keyframes kept minimal & tasteful */
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
