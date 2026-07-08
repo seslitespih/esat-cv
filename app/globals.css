@@ -241,3 +241,26 @@ body {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
 }
+
+/* ---------- Print / PDF ---------- */
+@media print {
+  html {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  /* Force every scroll-reveal element to its final, visible state. */
+  *,
+  *::before,
+  *::after {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    filter: none !important;
+  }
+  section {
+    padding-top: 2.2rem !important;
+    padding-bottom: 2.2rem !important;
+    break-inside: avoid;
+  }
+}

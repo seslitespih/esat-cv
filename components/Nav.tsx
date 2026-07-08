@@ -37,13 +37,13 @@ export function Nav() {
   return (
     <>
       <motion.div
-        className="fixed inset-x-0 top-0 z-[60] h-0.5 origin-left bg-gradient-to-r from-brand via-brand-2 to-brand-3"
+        className="fixed inset-x-0 top-0 z-[60] h-0.5 origin-left bg-gradient-to-r from-brand via-brand-2 to-brand-3 print:hidden"
         style={{ scaleX: progress }}
       />
 
       <header
         className={cn(
-          "fixed inset-x-0 top-0 z-50 transition-all duration-300",
+          "fixed inset-x-0 top-0 z-50 transition-all duration-300 print:hidden",
           scrolled ? "py-2" : "py-4"
         )}
       >

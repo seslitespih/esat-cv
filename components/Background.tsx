@@ -7,7 +7,7 @@
  */
 export function Background() {
   return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden print:hidden">
       {/* faint hairline grid, fading out */}
       <div
         className="absolute inset-x-0 top-0 h-[80vh] hairline-grid opacity-[0.5]"
