@@ -13,10 +13,7 @@ export function About() {
   return (
     <section id="about" className="relative py-24 sm:py-32">
       <div className="container-x">
-        <SectionHeader
-          eyebrow={t({ en: "About me", tr: "Hakkımda" })}
-          title={t({ en: "Who I am", tr: "Ben kimim" })}
-        />
+        <SectionHeader title={t({ en: "About me", tr: "Hakkımda" })} />
 
         {/* summary quote */}
         <Reveal className="mt-10">

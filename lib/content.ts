@@ -14,8 +14,8 @@ export const profile = {
     { en: "AI-Assisted Software Builder", tr: "AI Destekli Yazılım Geliştirici" },
   ] as Loc[],
   headline: {
-    en: "Quality Control Manager and Chinese interpreter who also builds practical software with AI.",
-    tr: "Kalite Kontrol Yöneticisi ve Çince tercüman; ayrıca AI ile pratik yazılımlar geliştiriyorum.",
+    en: "Quality Control Manager, AI software developer and Chinese interpreter.",
+    tr: "Kalite Kontrol Yöneticisi, AI ile yazılım geliştiricisi ve Çince tercüman.",
   } as Loc,
   location: { en: "Babaeski, Kırklareli", tr: "Babaeski, Kırklareli" } as Loc,
   birth: "16.01.1996 · Kırklareli",
@@ -418,7 +418,7 @@ export const international: IntlPlace[] = [
     },
   },
   {
-    country: { en: "China (business)", tr: "Çin (iş)" },
+    country: { en: "China", tr: "Çin" },
     flag: "🇨🇳",
     years: { en: "Ongoing", tr: "Sürüyor" },
     what: {

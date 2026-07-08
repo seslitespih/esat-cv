@@ -9,17 +9,19 @@ export function SectionHeader({
   description,
   center,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: React.ReactNode;
   description?: string;
   center?: boolean;
 }) {
   return (
     <Reveal className={cn("max-w-2xl", center && "mx-auto text-center")}>
-      <span className="section-eyebrow">
-        <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-        {eyebrow}
-      </span>
+      {eyebrow && (
+        <span className="section-eyebrow">
+          <span className="h-1.5 w-1.5 rounded-full bg-brand" />
+          {eyebrow}
+        </span>
+      )}
       <h2 className="section-title text-balance">{title}</h2>
       {description && (
         <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">{description}</p>
