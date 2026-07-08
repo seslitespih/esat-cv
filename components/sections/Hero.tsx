@@ -120,7 +120,7 @@ export function Hero() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="relative mx-auto w-full max-w-[19rem]"
+            className="relative mx-auto w-full max-w-[13rem]"
           >
             <Portrait />
             <div className="mt-4 flex flex-wrap justify-center gap-2">
