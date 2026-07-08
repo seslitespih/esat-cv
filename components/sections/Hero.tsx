@@ -107,7 +107,7 @@ export function Hero() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="relative mx-auto w-full max-w-[13rem]"
+            className="relative mx-auto w-full max-w-[11.5rem]"
           >
             <Portrait />
           </motion.div>
@@ -170,7 +170,7 @@ function Portrait() {
           // Drop a portrait at /public/portrait.jpg to replace the monogram.
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/portrait.png`}
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/portrait.jpg`}
             alt="Muhammet Esat Sağlam"
             className="h-full w-full object-cover"
             onError={() => setError(true)}
