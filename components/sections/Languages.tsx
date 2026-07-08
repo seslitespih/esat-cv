@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { useLang } from "@/lib/i18n";
 import { languages } from "@/lib/content";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -17,34 +16,18 @@ export function Languages() {
           title={t({ en: "Languages", tr: "Diller" })}
         />
 
-        <RevealGroup className="mt-12 grid gap-4 sm:grid-cols-2">
+        <RevealGroup className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {languages.map((l, i) => (
             <RevealItem key={i}>
-              <div className="card card-hover p-6">
-                <div className="mb-3 flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <span className="text-2xl">{l.flag}</span>
-                    <div>
-                      <h3 className="font-display font-semibold">{t(l.name)}</h3>
-                      <p className="text-xs text-muted">{t(l.level)}</p>
-                    </div>
-                  </div>
-                  <span className="font-display text-sm font-bold gradient-text">
-                    {l.value}%
-                  </span>
+              <div className="card card-hover flex items-center gap-4 p-5">
+                <span className="text-3xl">{l.flag}</span>
+                <div className="min-w-0">
+                  <h3 className="font-display font-semibold">{t(l.name)}</h3>
+                  <p className="text-sm text-muted">{t(l.level)}</p>
+                  {l.note && (
+                    <p className="mt-0.5 text-xs font-medium accent-text">{t(l.note)}</p>
+                  )}
                 </div>
-                <div className="h-2 w-full overflow-hidden rounded-full bg-line/60">
-                  <motion.div
-                    className="h-full rounded-full bg-gradient-to-r from-brand via-brand-2 to-brand-3"
-                    initial={{ width: 0 }}
-                    whileInView={{ width: `${l.value}%` }}
-                    viewport={{ once: true, margin: "-40px" }}
-                    transition={{ duration: 1.1, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
-                  />
-                </div>
-                {l.note && (
-                  <p className="mt-2 text-xs font-medium text-brand">{t(l.note)}</p>
-                )}
               </div>
             </RevealItem>
           ))}

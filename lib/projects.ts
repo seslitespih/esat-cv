@@ -10,6 +10,8 @@ export type Project = {
   platforms: string[];
   url?: string;
   github?: string;
+  /** Private/internal project — hide external links, show as by-request. */
+  private?: boolean;
   /** two tailwind color stops for the accent gradient */
   accent: [string, string];
   problem: Loc;
@@ -35,7 +37,7 @@ export const projects: Project[] = [
     },
     year: "2024",
     platforms: ["Web"],
-    url: "https://kkp-frontend.onrender.com/",
+    private: true,
     github: "#",
     accent: ["#6366f1", "#22d3ee"],
     featured: true,
@@ -85,7 +87,7 @@ export const projects: Project[] = [
     },
     year: "2024",
     platforms: ["Web"],
-    url: "https://sipariskontrol.netlify.app/",
+    private: true,
     github: "#",
     accent: ["#a855f7", "#6366f1"],
     featured: true,
@@ -135,7 +137,7 @@ export const projects: Project[] = [
     },
     year: "2025",
     platforms: ["Web", "iOS"],
-    url: "https://familyflow-saglam.web.app/transactions",
+    private: true,
     github: "#",
     accent: ["#10b981", "#6366f1"],
     featured: true,

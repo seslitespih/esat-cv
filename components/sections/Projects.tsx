@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowUpRight,
-  Github,
+  Lock,
   X,
   Layers,
   Target,
@@ -330,7 +330,7 @@ function ProjectModal({
               </div>
 
               {/* links */}
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-8 flex flex-wrap items-center gap-3">
                 {project.url && (
                   <a
                     href={project.url}
@@ -342,16 +342,12 @@ function ProjectModal({
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
                 )}
-                <a
-                  href={project.github ?? "#"}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-ghost"
-                  aria-disabled={project.github === "#"}
-                >
-                  <Github className="h-4 w-4" />
-                  {t({ en: "Source (private)", tr: "Kaynak (özel)" })}
-                </a>
+                {project.private && (
+                  <span className="chip">
+                    <Lock className="h-3.5 w-3.5" />
+                    {t({ en: "Private project · available on request", tr: "Özel proje · talep üzerine" })}
+                  </span>
+                )}
               </div>
             </div>
           </motion.div>

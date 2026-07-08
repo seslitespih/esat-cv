@@ -104,10 +104,14 @@ export function Hero() {
               <a href="#contact" className="btn-ghost">
                 {t({ en: "Get in touch", tr: "İletişime geç" })}
               </a>
-              <button onClick={() => window.print()} className="btn-ghost">
+              <a
+                href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/Muhammet-Esat-Saglam-CV.pdf`}
+                download
+                className="btn-ghost"
+              >
                 <FileDown className="h-4 w-4" />
-                PDF
-              </button>
+                {t({ en: "Download CV", tr: "CV indir" })}
+              </a>
             </motion.div>
           </div>
 
@@ -185,7 +189,7 @@ function Portrait() {
           // Drop a portrait at /public/portrait.jpg to replace the monogram.
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/portrait.jpg`}
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/portrait.png`}
             alt="Muhammet Esat Sağlam"
             className="h-full w-full object-cover"
             onError={() => setError(true)}

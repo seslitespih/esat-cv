@@ -17,7 +17,7 @@ export const profile = {
     en: "Quality Control Manager and Chinese interpreter who also builds practical software with AI.",
     tr: "Kalite Kontrol Yöneticisi ve Çince tercüman; ayrıca AI ile pratik yazılımlar geliştiriyorum.",
   } as Loc,
-  location: { en: "Istanbul, Türkiye", tr: "İstanbul, Türkiye" } as Loc,
+  location: { en: "Babaeski, Kırklareli", tr: "Babaeski, Kırklareli" } as Loc,
   birth: "16.01.1996 · Kırklareli",
   email: "esatsaglam@hotmail.com.tr",
   phone: "+90 547 123 19 96",
