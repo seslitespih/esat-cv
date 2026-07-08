@@ -132,8 +132,8 @@ export const projects: Project[] = [
     emoji: "💰",
     category: { en: "AI Product · Fintech", tr: "AI Ürün · Fintek" },
     tagline: {
-      en: "A shared family finance platform that reads receipts and WhatsApp messages to log spending automatically.",
-      tr: "Fişleri ve WhatsApp mesajlarını okuyup harcamayı otomatik kaydeden ortak aile finans platformu.",
+      en: "A shared family finance platform that logs spending automatically from receipts and from voice or text messages sent over WhatsApp.",
+      tr: "Fişlerden ve WhatsApp'tan gönderilen sesli/yazılı mesajlardan harcamayı otomatik kaydeden ortak aile finans platformu.",
     },
     year: "2025",
     platforms: ["Web", "iOS"],
@@ -146,23 +146,23 @@ export const projects: Project[] = [
       tr: "Ev bütçesi başarısız olur çünkü her harcamayı kaydetmek zahmetlidir. Çiftler kimin ne harcadığını kaybeder ve ay sonu bir tahmin oyununa döner.",
     },
     solution: {
-      en: "FamilyFlow removes the friction: scan a receipt with OCR or forward a bank's WhatsApp message, and AI categorizes the transaction into a shared family budget with monthly reports and analytics.",
-      tr: "FamilyFlow sürtünmeyi kaldırır: OCR ile fiş tarayın ya da bankanın WhatsApp mesajını iletin; AI işlemi ortak aile bütçesine kategorize eder, aylık rapor ve analitik sunar.",
+      en: "FamilyFlow removes the friction: scan a receipt with OCR, or pair the app with WhatsApp and simply send a voice or text message — AI understands it and logs the transaction into a shared family budget with monthly reports and analytics.",
+      tr: "FamilyFlow sürtünmeyi kaldırır: OCR ile fiş tarayın ya da uygulamayı WhatsApp ile eşleştirip sesli veya yazılı bir mesaj gönderin — AI mesajı anlar ve işlemi ortak aile bütçesine işler; aylık rapor ve analitik sunar.",
     },
     architecture: {
-      en: "React web app + native iOS client on a Firebase backend (Auth, Firestore, Cloud Functions). OCR and message parsing feed an AI categorization pipeline; shared budgets sync in real time across family members.",
-      tr: "Firebase backend (Auth, Firestore, Cloud Functions) üzerinde React web + native iOS istemci. OCR ve mesaj ayrıştırma, bir AI kategorizasyon hattını besler; ortak bütçeler aile üyeleri arasında gerçek zamanlı senkronize olur.",
+      en: "React web app + native iOS client on a Firebase backend (Auth, Firestore, Cloud Functions). Receipt OCR and WhatsApp voice/text messages feed an AI understanding & categorization pipeline; shared budgets sync in real time across family members.",
+      tr: "Firebase backend (Auth, Firestore, Cloud Functions) üzerinde React web + native iOS istemci. Fiş OCR'ı ve WhatsApp'tan gelen sesli/yazılı mesajlar, bir AI anlama & kategorizasyon hattını besler; ortak bütçeler aile üyeleri arasında gerçek zamanlı senkronize olur.",
     },
     features: [
       { en: "OCR receipt scanning", tr: "OCR ile fiş tarama" },
-      { en: "WhatsApp bank-message parsing", tr: "WhatsApp banka mesajı ayrıştırma" },
-      { en: "AI transaction categorization", tr: "AI işlem kategorizasyonu" },
+      { en: "WhatsApp pairing: log spending by voice or text message", tr: "WhatsApp eşleştirme: sesli/yazılı mesajla harcama kaydı" },
+      { en: "AI understands the message & categorizes it", tr: "AI mesajı anlar ve kategorize eder" },
       { en: "Shared family budgets", tr: "Ortak aile bütçeleri" },
       { en: "Monthly reports & analytics", tr: "Aylık raporlar & analitik" },
       { en: "Smart notifications", tr: "Akıllı bildirimler" },
     ],
     challenges: [
-      { en: "Parsing many bank message formats reliably", tr: "Çok sayıda banka mesaj formatını güvenilir ayrıştırmak" },
+      { en: "Understanding free-form voice & text messages reliably", tr: "Serbest biçimli sesli/yazılı mesajları güvenilir anlamak" },
       { en: "Accurate AI categorization for Turkish merchants", tr: "Türk işletmeler için isabetli AI kategorizasyonu" },
     ],
     roadmap: [

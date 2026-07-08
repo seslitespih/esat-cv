@@ -218,8 +218,8 @@ export const experiences: Experience[] = [
     },
     points: [
       {
-        en: "Ran hotel reservations, guest welcome and customer-satisfaction processes in both English and Chinese.",
-        tr: "Otel rezervasyonu, misafir karşılama ve müşteri memnuniyeti süreçlerini İngilizce ve Çince yürüttüm.",
+        en: "During a summer break at university, ran hotel reservations, guest welcome and customer-satisfaction processes in both English and Chinese.",
+        tr: "Üniversite yaz döneminde otel rezervasyonu, misafir karşılama ve müşteri memnuniyeti süreçlerini İngilizce ve Çince yürüttüm.",
       },
     ],
     tags: ["Hospitality", "Chinese Immersion", "Guest Relations"],
@@ -271,9 +271,9 @@ export const skillGroups: SkillGroup[] = [
   {
     title: { en: "Software & AI", tr: "Yazılım & AI" },
     items: [
-      { en: "AI-assisted development (vibe coding)", tr: "AI destekli geliştirme (vibe coding)" },
-      { en: "React · Next.js · React Native · Expo", tr: "React · Next.js · React Native · Expo" },
-      { en: "Firebase · Supabase · Vercel · Render", tr: "Firebase · Supabase · Vercel · Render" },
+      { en: "AI-assisted software & system development", tr: "AI destekli yazılım & sistem geliştirme" },
+      { en: "Web, iOS and Android app development", tr: "Web, iOS ve Android uygulama geliştirme" },
+      { en: "Automating operational workflows", tr: "Operasyonel iş akışlarını otomatikleştirme" },
       { en: "E-commerce management", tr: "E-ticaret yönetimi" },
     ],
   },
