@@ -82,7 +82,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.32 }}
-              className="mt-9 flex flex-wrap gap-3"
+              className="mt-9 flex flex-wrap gap-3 print:hidden"
             >
               <a href="#projects" className="btn-primary">
                 {t({ en: "View my work", tr: "Projelerimi gör" })}

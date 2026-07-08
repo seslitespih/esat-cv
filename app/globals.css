@@ -244,9 +244,17 @@ body {
 
 /* ---------- Print / PDF ---------- */
 @media print {
+  @page {
+    size: A4;
+    margin: 12mm 12mm;
+  }
   html {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+    font-size: 13px;
+  }
+  body {
+    background: #fff !important;
   }
   /* Force every scroll-reveal element to its final, visible state. */
   *,
@@ -257,10 +265,38 @@ body {
     animation: none !important;
     transition: none !important;
     filter: none !important;
+    box-shadow: none !important;
   }
+  /* Tighten the generous on-screen vertical rhythm for paper. */
   section {
-    padding-top: 2.2rem !important;
-    padding-bottom: 2.2rem !important;
+    padding-top: 1.4rem !important;
+    padding-bottom: 1.4rem !important;
+  }
+  #top {
+    padding-top: 0.5rem !important;
+  }
+  .container-x,
+  .container-wide {
+    max-width: 100% !important;
+  }
+  /* Keep blocks whole across page breaks. */
+  .card,
+  article,
+  li,
+  .chip {
     break-inside: avoid;
+  }
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  /* Tighten grid gaps a touch on paper. */
+  .grid {
+    gap: 0.9rem !important;
+  }
+  /* Hide interactive-only bits that make no sense on paper. */
+  .print-hide {
+    display: none !important;
   }
 }
