@@ -1,11 +1,6 @@
 /** @type {import('next').NextConfig} */
 
-// When deploying to GitHub Pages the site is served from /<repo>, so we need
-// a basePath. Locally (and on root-domain hosts) it stays empty.
-const isPages = process.env.GH_PAGES === "true";
-const repo = "esat-cv";
-const basePath = isPages ? `/${repo}` : "";
-
+// Served from the root of the custom domain (esatsaglam.com), so no basePath.
 const nextConfig = {
   reactStrictMode: true,
   // Fully static site (no server features) — exports to `out/`.
@@ -14,11 +9,8 @@ const nextConfig = {
     unoptimized: true,
   },
   trailingSlash: true,
-  basePath: basePath || undefined,
-  assetPrefix: basePath || undefined,
-  // Exposed to the client so plain <img>/asset paths can respect the basePath.
   env: {
-    NEXT_PUBLIC_BASE_PATH: basePath,
+    NEXT_PUBLIC_BASE_PATH: "",
   },
 };
 

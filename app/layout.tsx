@@ -23,7 +23,7 @@ const fraunces = Fraunces({
   axes: ["opsz", "SOFT"],
 });
 
-const siteUrl = "https://esatsaglam.dev";
+const siteUrl = "https://esatsaglam.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
