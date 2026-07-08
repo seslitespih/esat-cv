@@ -26,8 +26,7 @@ export function Reveal({ children, className, delay = 0, as = "div" }: Props) {
       className={className}
       variants={variants}
       initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, margin: "-80px" }}
+      animate="show"
       transition={{ delay }}
     >
       {children}
@@ -49,8 +48,7 @@ export function RevealGroup({
     <motion.div
       className={className}
       initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, margin: "-60px" }}
+      animate="show"
       variants={{
         hidden: {},
         show: { transition: { staggerChildren: stagger } },
