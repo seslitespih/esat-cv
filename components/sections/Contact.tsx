@@ -41,8 +41,8 @@ export function Contact() {
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted">
                 {t({
-                  en: "Open to international and remote roles in quality, operations, interpretation or AI-assisted product work.",
-                  tr: "Kalite, operasyon, tercümanlık veya AI destekli ürün alanında uluslararası ve uzaktan rollere açığım.",
+                  en: "Feel free to reach out — for a project, a collaboration, or just to say hello.",
+                  tr: "Bir proje, iş birliği ya da sadece merhaba demek için bana ulaşabilirsin.",
                 })}
               </p>
 

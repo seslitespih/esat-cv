@@ -25,19 +25,6 @@ export function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
           {/* left */}
           <div>
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="mb-7 inline-flex items-center gap-2.5 text-sm text-muted"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
-              </span>
-              {t(profile.available)}
-            </motion.div>
-
             <motion.h1
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -123,12 +110,6 @@ export function Hero() {
             className="relative mx-auto w-full max-w-[13rem]"
           >
             <Portrait />
-            <div className="mt-4 flex flex-wrap justify-center gap-2">
-              <span className="chip">🇨🇳 HSK 4 · HSKK</span>
-              <span className="chip">
-                🎓 {t({ en: "Honor · 3.31", tr: "Onur · 3.31" })}
-              </span>
-            </div>
           </motion.div>
         </div>
 

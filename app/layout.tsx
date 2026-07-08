@@ -23,7 +23,7 @@ const fraunces = Fraunces({
   axes: ["opsz", "SOFT"],
 });
 
-const siteUrl = "https://esatsaglam.com";
+const siteUrl = "https://cv.esatsaglam.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -59,7 +59,13 @@ export const metadata: Metadata = {
     description:
       "Quality Control Manager · Chinese Interpreter · Multilingual Specialist · AI Builder",
   },
-  robots: { index: true, follow: true },
+  // Private CV — keep it out of all search engines.
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: { index: false, follow: false, noimageindex: true },
+  },
 };
 
 export const viewport: Viewport = {
